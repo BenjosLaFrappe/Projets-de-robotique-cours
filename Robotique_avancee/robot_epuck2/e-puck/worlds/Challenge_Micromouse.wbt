@@ -1,0 +1,3419 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+
+WorldInfo {
+  title "Challenge Micromouse - e-puck2"
+  basicTimeStep 16
+}
+Viewpoint {
+  fieldOfView 0.85
+  orientation -0.563399909285849 0.5633999092765567 0.604285598408455 2.054463216202227
+  position 0.1837107693883595 -0.486680147032835 6.37972853827526
+}
+Background {
+  skyColor [
+    0.22 0.25 0.3
+  ]
+}
+DirectionalLight {
+  ambientIntensity 0.5
+  direction -0.3 0.4 -1
+  intensity 2
+  castShadows TRUE
+}
+DirectionalLight {
+  direction 0.5 -0.4 -1
+  intensity 0.7
+}
+DEF SOL Solid {
+  translation 0 0 -0.025
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.1 0.12 0.145
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 4.098 4.098 0.05
+      }
+    }
+  ]
+  name "sol"
+  boundingObject Box {
+    size 4.098 4.098 0.05
+  }
+}
+DEF GRILLE_X_1 Pose {
+  translation -1.8 0 0.0002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.17 0.19 0.21
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.002 4.08 0.0003
+      }
+    }
+  ]
+}
+DEF GRILLE_X_2 Pose {
+  translation -1.56 0 0.0002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.17 0.19 0.21
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.002 4.08 0.0003
+      }
+    }
+  ]
+}
+DEF GRILLE_X_3 Pose {
+  translation -1.32 0 0.0002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.17 0.19 0.21
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.002 4.08 0.0003
+      }
+    }
+  ]
+}
+DEF GRILLE_X_4 Pose {
+  translation -1.08 0 0.0002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.17 0.19 0.21
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.002 4.08 0.0003
+      }
+    }
+  ]
+}
+DEF GRILLE_X_5 Pose {
+  translation -0.84 0 0.0002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.17 0.19 0.21
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.002 4.08 0.0003
+      }
+    }
+  ]
+}
+DEF GRILLE_X_6 Pose {
+  translation -0.6 0 0.0002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.17 0.19 0.21
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.002 4.08 0.0003
+      }
+    }
+  ]
+}
+DEF GRILLE_X_7 Pose {
+  translation -0.36 0 0.0002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.17 0.19 0.21
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.002 4.08 0.0003
+      }
+    }
+  ]
+}
+DEF GRILLE_X_8 Pose {
+  translation -0.12 0 0.0002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.17 0.19 0.21
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.002 4.08 0.0003
+      }
+    }
+  ]
+}
+DEF GRILLE_X_9 Pose {
+  translation 0.12 0 0.0002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.17 0.19 0.21
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.002 4.08 0.0003
+      }
+    }
+  ]
+}
+DEF GRILLE_X_10 Pose {
+  translation 0.36 0 0.0002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.17 0.19 0.21
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.002 4.08 0.0003
+      }
+    }
+  ]
+}
+DEF GRILLE_X_11 Pose {
+  translation 0.6 0 0.0002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.17 0.19 0.21
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.002 4.08 0.0003
+      }
+    }
+  ]
+}
+DEF GRILLE_X_12 Pose {
+  translation 0.84 0 0.0002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.17 0.19 0.21
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.002 4.08 0.0003
+      }
+    }
+  ]
+}
+DEF GRILLE_X_13 Pose {
+  translation 1.08 0 0.0002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.17 0.19 0.21
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.002 4.08 0.0003
+      }
+    }
+  ]
+}
+DEF GRILLE_X_14 Pose {
+  translation 1.32 0 0.0002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.17 0.19 0.21
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.002 4.08 0.0003
+      }
+    }
+  ]
+}
+DEF GRILLE_X_15 Pose {
+  translation 1.56 0 0.0002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.17 0.19 0.21
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.002 4.08 0.0003
+      }
+    }
+  ]
+}
+DEF GRILLE_X_16 Pose {
+  translation 1.8 0 0.0002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.17 0.19 0.21
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.002 4.08 0.0003
+      }
+    }
+  ]
+}
+DEF GRILLE_Y_1 Pose {
+  translation 0 -1.8 0.0002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.17 0.19 0.21
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 4.08 0.002 0.0003
+      }
+    }
+  ]
+}
+DEF GRILLE_Y_2 Pose {
+  translation 0 -1.56 0.0002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.17 0.19 0.21
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 4.08 0.002 0.0003
+      }
+    }
+  ]
+}
+DEF GRILLE_Y_3 Pose {
+  translation 0 -1.32 0.0002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.17 0.19 0.21
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 4.08 0.002 0.0003
+      }
+    }
+  ]
+}
+DEF GRILLE_Y_4 Pose {
+  translation 0 -1.08 0.0002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.17 0.19 0.21
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 4.08 0.002 0.0003
+      }
+    }
+  ]
+}
+DEF GRILLE_Y_5 Pose {
+  translation 0 -0.84 0.0002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.17 0.19 0.21
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 4.08 0.002 0.0003
+      }
+    }
+  ]
+}
+DEF GRILLE_Y_6 Pose {
+  translation 0 -0.6 0.0002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.17 0.19 0.21
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 4.08 0.002 0.0003
+      }
+    }
+  ]
+}
+DEF GRILLE_Y_7 Pose {
+  translation 0 -0.36 0.0002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.17 0.19 0.21
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 4.08 0.002 0.0003
+      }
+    }
+  ]
+}
+DEF GRILLE_Y_8 Pose {
+  translation 0 -0.12 0.0002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.17 0.19 0.21
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 4.08 0.002 0.0003
+      }
+    }
+  ]
+}
+DEF GRILLE_Y_9 Pose {
+  translation 0 0.12 0.0002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.17 0.19 0.21
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 4.08 0.002 0.0003
+      }
+    }
+  ]
+}
+DEF GRILLE_Y_10 Pose {
+  translation 0 0.36 0.0002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.17 0.19 0.21
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 4.08 0.002 0.0003
+      }
+    }
+  ]
+}
+DEF GRILLE_Y_11 Pose {
+  translation 0 0.6 0.0002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.17 0.19 0.21
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 4.08 0.002 0.0003
+      }
+    }
+  ]
+}
+DEF GRILLE_Y_12 Pose {
+  translation 0 0.84 0.0002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.17 0.19 0.21
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 4.08 0.002 0.0003
+      }
+    }
+  ]
+}
+DEF GRILLE_Y_13 Pose {
+  translation 0 1.08 0.0002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.17 0.19 0.21
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 4.08 0.002 0.0003
+      }
+    }
+  ]
+}
+DEF GRILLE_Y_14 Pose {
+  translation 0 1.32 0.0002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.17 0.19 0.21
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 4.08 0.002 0.0003
+      }
+    }
+  ]
+}
+DEF GRILLE_Y_15 Pose {
+  translation 0 1.56 0.0002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.17 0.19 0.21
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 4.08 0.002 0.0003
+      }
+    }
+  ]
+}
+DEF GRILLE_Y_16 Pose {
+  translation 0 1.8 0.0002
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.17 0.19 0.21
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 4.08 0.002 0.0003
+      }
+    }
+  ]
+}
+DEF DEPART_1 Pose {
+  translation -1.92 0 0.0005
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.12 0.72 0.36
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.19 0.19 0.0005
+      }
+    }
+  ]
+}
+DEF DEPART_2 Pose {
+  translation 1.92 0 0.0005
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.12 0.4 0.88
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.19 0.19 0.0005
+      }
+    }
+  ]
+}
+DEF ARRIVEE Pose {
+  translation 0 0 0.0005
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.96 0.74 0.12
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.19 0.19 0.0005
+      }
+    }
+  ]
+}
+DEF DIRECTION_CIBLE Pose {
+  translation 0.035 0 0.001
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.2 0.14 0.04
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.09 0.012 0.0003
+      }
+    }
+  ]
+}
+DEF MUR_001 Solid {
+  translation 0 -2.04 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 4.098 0.018 0.1
+      }
+    }
+  ]
+  name "mur_001"
+  boundingObject Box {
+    size 4.098 0.018 0.1
+  }
+}
+DEF MUR_002 Solid {
+  translation -1.92 -1.8 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_002"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_003 Solid {
+  translation -1.44 -1.8 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_003"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_004 Solid {
+  translation -0.36 -1.8 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.498 0.018 0.1
+      }
+    }
+  ]
+  name "mur_004"
+  boundingObject Box {
+    size 0.498 0.018 0.1
+  }
+}
+DEF MUR_005 Solid {
+  translation 0.24 -1.8 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_005"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_006 Solid {
+  translation 0.84 -1.8 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.498 0.018 0.1
+      }
+    }
+  ]
+  name "mur_006"
+  boundingObject Box {
+    size 0.498 0.018 0.1
+  }
+}
+DEF MUR_007 Solid {
+  translation 1.92 -1.8 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_007"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_008 Solid {
+  translation -1.68 -1.56 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_008"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_009 Solid {
+  translation -0.24 -1.56 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_009"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_010 Solid {
+  translation 0.48 -1.56 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_010"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_011 Solid {
+  translation 1.44 -1.56 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.738 0.018 0.1
+      }
+    }
+  ]
+  name "mur_011"
+  boundingObject Box {
+    size 0.738 0.018 0.1
+  }
+}
+DEF MUR_012 Solid {
+  translation -1.92 -1.32 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_012"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_013 Solid {
+  translation -1.2 -1.32 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_013"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_014 Solid {
+  translation -0.24 -1.32 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_014"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_015 Solid {
+  translation 0.24 -1.32 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_015"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_016 Solid {
+  translation 1.2 -1.32 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 1.218 0.018 0.1
+      }
+    }
+  ]
+  name "mur_016"
+  boundingObject Box {
+    size 1.218 0.018 0.1
+  }
+}
+DEF MUR_017 Solid {
+  translation -1.44 -1.08 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_017"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_018 Solid {
+  translation -0.72 -1.08 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.738 0.018 0.1
+      }
+    }
+  ]
+  name "mur_018"
+  boundingObject Box {
+    size 0.738 0.018 0.1
+  }
+}
+DEF MUR_019 Solid {
+  translation 0.6 -1.08 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.978 0.018 0.1
+      }
+    }
+  ]
+  name "mur_019"
+  boundingObject Box {
+    size 0.978 0.018 0.1
+  }
+}
+DEF MUR_020 Solid {
+  translation 1.92 -1.08 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_020"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_021 Solid {
+  translation -1.68 -0.84 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_021"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_022 Solid {
+  translation -0.96 -0.84 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.738 0.018 0.1
+      }
+    }
+  ]
+  name "mur_022"
+  boundingObject Box {
+    size 0.738 0.018 0.1
+  }
+}
+DEF MUR_023 Solid {
+  translation -0.12 -0.84 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.498 0.018 0.1
+      }
+    }
+  ]
+  name "mur_023"
+  boundingObject Box {
+    size 0.498 0.018 0.1
+  }
+}
+DEF MUR_024 Solid {
+  translation 0.84 -0.84 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.978 0.018 0.1
+      }
+    }
+  ]
+  name "mur_024"
+  boundingObject Box {
+    size 0.978 0.018 0.1
+  }
+}
+DEF MUR_025 Solid {
+  translation 1.68 -0.84 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_025"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_026 Solid {
+  translation -1.68 -0.6 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_026"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_027 Solid {
+  translation -1.2 -0.6 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_027"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_028 Solid {
+  translation 0 -0.6 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_028"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_029 Solid {
+  translation 0.48 -0.6 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_029"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_030 Solid {
+  translation 1.32 -0.6 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.498 0.018 0.1
+      }
+    }
+  ]
+  name "mur_030"
+  boundingObject Box {
+    size 0.498 0.018 0.1
+  }
+}
+DEF MUR_031 Solid {
+  translation -1.68 -0.36 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_031"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_032 Solid {
+  translation -1.08 -0.36 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.498 0.018 0.1
+      }
+    }
+  ]
+  name "mur_032"
+  boundingObject Box {
+    size 0.498 0.018 0.1
+  }
+}
+DEF MUR_033 Solid {
+  translation 0 -0.36 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_033"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_034 Solid {
+  translation 1.08 -0.36 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.498 0.018 0.1
+      }
+    }
+  ]
+  name "mur_034"
+  boundingObject Box {
+    size 0.498 0.018 0.1
+  }
+}
+DEF MUR_035 Solid {
+  translation 1.68 -0.36 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_035"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_036 Solid {
+  translation -1.92 -0.12 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_036"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_037 Solid {
+  translation -1.44 -0.12 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_037"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_038 Solid {
+  translation -0.72 -0.12 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.738 0.018 0.1
+      }
+    }
+  ]
+  name "mur_038"
+  boundingObject Box {
+    size 0.738 0.018 0.1
+  }
+}
+DEF MUR_039 Solid {
+  translation 0.24 -0.12 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.738 0.018 0.1
+      }
+    }
+  ]
+  name "mur_039"
+  boundingObject Box {
+    size 0.738 0.018 0.1
+  }
+}
+DEF MUR_040 Solid {
+  translation 1.44 -0.12 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_040"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_041 Solid {
+  translation 1.92 -0.12 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_041"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_042 Solid {
+  translation -1.92 0.12 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_042"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_043 Solid {
+  translation -1.44 0.12 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_043"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_044 Solid {
+  translation -0.24 0.12 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.738 0.018 0.1
+      }
+    }
+  ]
+  name "mur_044"
+  boundingObject Box {
+    size 0.738 0.018 0.1
+  }
+}
+DEF MUR_045 Solid {
+  translation 0.72 0.12 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.738 0.018 0.1
+      }
+    }
+  ]
+  name "mur_045"
+  boundingObject Box {
+    size 0.738 0.018 0.1
+  }
+}
+DEF MUR_046 Solid {
+  translation 1.44 0.12 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_046"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_047 Solid {
+  translation 1.92 0.12 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_047"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_048 Solid {
+  translation -1.68 0.36 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_048"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_049 Solid {
+  translation -1.08 0.36 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.498 0.018 0.1
+      }
+    }
+  ]
+  name "mur_049"
+  boundingObject Box {
+    size 0.498 0.018 0.1
+  }
+}
+DEF MUR_050 Solid {
+  translation 0 0.36 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_050"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_051 Solid {
+  translation 1.08 0.36 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.498 0.018 0.1
+      }
+    }
+  ]
+  name "mur_051"
+  boundingObject Box {
+    size 0.498 0.018 0.1
+  }
+}
+DEF MUR_052 Solid {
+  translation 1.68 0.36 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_052"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_053 Solid {
+  translation -1.32 0.6 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.498 0.018 0.1
+      }
+    }
+  ]
+  name "mur_053"
+  boundingObject Box {
+    size 0.498 0.018 0.1
+  }
+}
+DEF MUR_054 Solid {
+  translation -0.48 0.6 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_054"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_055 Solid {
+  translation 0 0.6 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_055"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_056 Solid {
+  translation 1.2 0.6 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_056"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_057 Solid {
+  translation 1.68 0.6 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_057"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_058 Solid {
+  translation -1.68 0.84 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_058"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_059 Solid {
+  translation -0.84 0.84 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.978 0.018 0.1
+      }
+    }
+  ]
+  name "mur_059"
+  boundingObject Box {
+    size 0.978 0.018 0.1
+  }
+}
+DEF MUR_060 Solid {
+  translation 0.12 0.84 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.498 0.018 0.1
+      }
+    }
+  ]
+  name "mur_060"
+  boundingObject Box {
+    size 0.498 0.018 0.1
+  }
+}
+DEF MUR_061 Solid {
+  translation 0.96 0.84 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.738 0.018 0.1
+      }
+    }
+  ]
+  name "mur_061"
+  boundingObject Box {
+    size 0.738 0.018 0.1
+  }
+}
+DEF MUR_062 Solid {
+  translation 1.68 0.84 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_062"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_063 Solid {
+  translation -1.92 1.08 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_063"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_064 Solid {
+  translation -0.6 1.08 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.978 0.018 0.1
+      }
+    }
+  ]
+  name "mur_064"
+  boundingObject Box {
+    size 0.978 0.018 0.1
+  }
+}
+DEF MUR_065 Solid {
+  translation 0.72 1.08 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.738 0.018 0.1
+      }
+    }
+  ]
+  name "mur_065"
+  boundingObject Box {
+    size 0.738 0.018 0.1
+  }
+}
+DEF MUR_066 Solid {
+  translation 1.44 1.08 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_066"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_067 Solid {
+  translation -1.2 1.32 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 1.218 0.018 0.1
+      }
+    }
+  ]
+  name "mur_067"
+  boundingObject Box {
+    size 1.218 0.018 0.1
+  }
+}
+DEF MUR_068 Solid {
+  translation -0.24 1.32 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_068"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_069 Solid {
+  translation 0.24 1.32 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_069"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_070 Solid {
+  translation 1.2 1.32 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_070"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_071 Solid {
+  translation 1.92 1.32 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_071"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_072 Solid {
+  translation -1.44 1.56 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.738 0.018 0.1
+      }
+    }
+  ]
+  name "mur_072"
+  boundingObject Box {
+    size 0.738 0.018 0.1
+  }
+}
+DEF MUR_073 Solid {
+  translation -0.48 1.56 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_073"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_074 Solid {
+  translation 0.24 1.56 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_074"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_075 Solid {
+  translation 1.68 1.56 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_075"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_076 Solid {
+  translation -1.92 1.8 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_076"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_077 Solid {
+  translation -0.84 1.8 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.498 0.018 0.1
+      }
+    }
+  ]
+  name "mur_077"
+  boundingObject Box {
+    size 0.498 0.018 0.1
+  }
+}
+DEF MUR_078 Solid {
+  translation -0.24 1.8 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_078"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_079 Solid {
+  translation 0.36 1.8 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.498 0.018 0.1
+      }
+    }
+  ]
+  name "mur_079"
+  boundingObject Box {
+    size 0.498 0.018 0.1
+  }
+}
+DEF MUR_080 Solid {
+  translation 1.44 1.8 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_080"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_081 Solid {
+  translation 1.92 1.8 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.258 0.018 0.1
+      }
+    }
+  ]
+  name "mur_081"
+  boundingObject Box {
+    size 0.258 0.018 0.1
+  }
+}
+DEF MUR_082 Solid {
+  translation 0 2.04 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 4.098 0.018 0.1
+      }
+    }
+  ]
+  name "mur_082"
+  boundingObject Box {
+    size 4.098 0.018 0.1
+  }
+}
+DEF MUR_083 Solid {
+  translation -2.04 0 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 4.098 0.1
+      }
+    }
+  ]
+  name "mur_083"
+  boundingObject Box {
+    size 0.018 4.098 0.1
+  }
+}
+DEF MUR_084 Solid {
+  translation -1.8 -1.08 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.498 0.1
+      }
+    }
+  ]
+  name "mur_084"
+  boundingObject Box {
+    size 0.018 0.498 0.1
+  }
+}
+DEF MUR_085 Solid {
+  translation -1.8 -0.24 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.258 0.1
+      }
+    }
+  ]
+  name "mur_085"
+  boundingObject Box {
+    size 0.018 0.258 0.1
+  }
+}
+DEF MUR_086 Solid {
+  translation -1.8 0.84 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.498 0.1
+      }
+    }
+  ]
+  name "mur_086"
+  boundingObject Box {
+    size 0.018 0.498 0.1
+  }
+}
+DEF MUR_087 Solid {
+  translation -1.56 -1.44 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.738 0.1
+      }
+    }
+  ]
+  name "mur_087"
+  boundingObject Box {
+    size 0.018 0.738 0.1
+  }
+}
+DEF MUR_088 Solid {
+  translation -1.56 -0.72 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.258 0.1
+      }
+    }
+  ]
+  name "mur_088"
+  boundingObject Box {
+    size 0.018 0.258 0.1
+  }
+}
+DEF MUR_089 Solid {
+  translation -1.56 0.12 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.978 0.1
+      }
+    }
+  ]
+  name "mur_089"
+  boundingObject Box {
+    size 0.018 0.978 0.1
+  }
+}
+DEF MUR_090 Solid {
+  translation -1.56 1.2 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.258 0.1
+      }
+    }
+  ]
+  name "mur_090"
+  boundingObject Box {
+    size 0.018 0.258 0.1
+  }
+}
+DEF MUR_091 Solid {
+  translation -1.56 1.8 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.498 0.1
+      }
+    }
+  ]
+  name "mur_091"
+  boundingObject Box {
+    size 0.018 0.498 0.1
+  }
+}
+DEF MUR_092 Solid {
+  translation -1.32 -1.56 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.498 0.1
+      }
+    }
+  ]
+  name "mur_092"
+  boundingObject Box {
+    size 0.018 0.498 0.1
+  }
+}
+DEF MUR_093 Solid {
+  translation -1.32 -0.24 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.258 0.1
+      }
+    }
+  ]
+  name "mur_093"
+  boundingObject Box {
+    size 0.018 0.258 0.1
+  }
+}
+DEF MUR_094 Solid {
+  translation -1.32 0.96 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.738 0.1
+      }
+    }
+  ]
+  name "mur_094"
+  boundingObject Box {
+    size 0.018 0.738 0.1
+  }
+}
+DEF MUR_095 Solid {
+  translation -1.32 1.68 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.258 0.1
+      }
+    }
+  ]
+  name "mur_095"
+  boundingObject Box {
+    size 0.018 0.258 0.1
+  }
+}
+DEF MUR_096 Solid {
+  translation -1.08 -1.8 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.498 0.1
+      }
+    }
+  ]
+  name "mur_096"
+  boundingObject Box {
+    size 0.018 0.498 0.1
+  }
+}
+DEF MUR_097 Solid {
+  translation -1.08 -0.96 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.738 0.1
+      }
+    }
+  ]
+  name "mur_097"
+  boundingObject Box {
+    size 0.018 0.738 0.1
+  }
+}
+DEF MUR_098 Solid {
+  translation -1.08 0 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.258 0.1
+      }
+    }
+  ]
+  name "mur_098"
+  boundingObject Box {
+    size 0.018 0.258 0.1
+  }
+}
+DEF MUR_099 Solid {
+  translation -1.08 0.48 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.258 0.1
+      }
+    }
+  ]
+  name "mur_099"
+  boundingObject Box {
+    size 0.018 0.258 0.1
+  }
+}
+DEF MUR_100 Solid {
+  translation -0.84 -1.68 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.738 0.1
+      }
+    }
+  ]
+  name "mur_100"
+  boundingObject Box {
+    size 0.018 0.738 0.1
+  }
+}
+DEF MUR_101 Solid {
+  translation -0.84 -0.48 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.258 0.1
+      }
+    }
+  ]
+  name "mur_101"
+  boundingObject Box {
+    size 0.018 0.258 0.1
+  }
+}
+DEF MUR_102 Solid {
+  translation -0.84 0.12 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.498 0.1
+      }
+    }
+  ]
+  name "mur_102"
+  boundingObject Box {
+    size 0.018 0.498 0.1
+  }
+}
+DEF MUR_103 Solid {
+  translation -0.84 0.72 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.258 0.1
+      }
+    }
+  ]
+  name "mur_103"
+  boundingObject Box {
+    size 0.018 0.258 0.1
+  }
+}
+DEF MUR_104 Solid {
+  translation -0.84 1.68 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.258 0.1
+      }
+    }
+  ]
+  name "mur_104"
+  boundingObject Box {
+    size 0.018 0.258 0.1
+  }
+}
+DEF MUR_105 Solid {
+  translation -0.6 -1.56 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.498 0.1
+      }
+    }
+  ]
+  name "mur_105"
+  boundingObject Box {
+    size 0.018 0.498 0.1
+  }
+}
+DEF MUR_106 Solid {
+  translation -0.6 -0.6 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.498 0.1
+      }
+    }
+  ]
+  name "mur_106"
+  boundingObject Box {
+    size 0.018 0.498 0.1
+  }
+}
+DEF MUR_107 Solid {
+  translation -0.6 0.24 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.258 0.1
+      }
+    }
+  ]
+  name "mur_107"
+  boundingObject Box {
+    size 0.018 0.258 0.1
+  }
+}
+DEF MUR_108 Solid {
+  translation -0.6 1.56 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.498 0.1
+      }
+    }
+  ]
+  name "mur_108"
+  boundingObject Box {
+    size 0.018 0.498 0.1
+  }
+}
+DEF MUR_109 Solid {
+  translation -0.36 -1.8 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.498 0.1
+      }
+    }
+  ]
+  name "mur_109"
+  boundingObject Box {
+    size 0.018 0.498 0.1
+  }
+}
+DEF MUR_110 Solid {
+  translation -0.36 -1.2 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.258 0.1
+      }
+    }
+  ]
+  name "mur_110"
+  boundingObject Box {
+    size 0.018 0.258 0.1
+  }
+}
+DEF MUR_111 Solid {
+  translation -0.36 -0.72 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.258 0.1
+      }
+    }
+  ]
+  name "mur_111"
+  boundingObject Box {
+    size 0.018 0.258 0.1
+  }
+}
+DEF MUR_112 Solid {
+  translation -0.36 -0.24 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.258 0.1
+      }
+    }
+  ]
+  name "mur_112"
+  boundingObject Box {
+    size 0.018 0.258 0.1
+  }
+}
+DEF MUR_113 Solid {
+  translation -0.36 0.6 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.498 0.1
+      }
+    }
+  ]
+  name "mur_113"
+  boundingObject Box {
+    size 0.018 0.498 0.1
+  }
+}
+DEF MUR_114 Solid {
+  translation -0.12 -1.32 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.498 0.1
+      }
+    }
+  ]
+  name "mur_114"
+  boundingObject Box {
+    size 0.018 0.498 0.1
+  }
+}
+DEF MUR_115 Solid {
+  translation -0.12 1.08 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 1.938 0.1
+      }
+    }
+  ]
+  name "mur_115"
+  boundingObject Box {
+    size 0.018 1.938 0.1
+  }
+}
+DEF MUR_116 Solid {
+  translation 0.12 -1.08 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 1.938 0.1
+      }
+    }
+  ]
+  name "mur_116"
+  boundingObject Box {
+    size 0.018 1.938 0.1
+  }
+}
+DEF MUR_117 Solid {
+  translation 0.12 1.32 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.498 0.1
+      }
+    }
+  ]
+  name "mur_117"
+  boundingObject Box {
+    size 0.018 0.498 0.1
+  }
+}
+DEF MUR_118 Solid {
+  translation 0.36 -0.6 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.498 0.1
+      }
+    }
+  ]
+  name "mur_118"
+  boundingObject Box {
+    size 0.018 0.498 0.1
+  }
+}
+DEF MUR_119 Solid {
+  translation 0.36 0.24 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.258 0.1
+      }
+    }
+  ]
+  name "mur_119"
+  boundingObject Box {
+    size 0.018 0.258 0.1
+  }
+}
+DEF MUR_120 Solid {
+  translation 0.36 0.72 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.258 0.1
+      }
+    }
+  ]
+  name "mur_120"
+  boundingObject Box {
+    size 0.018 0.258 0.1
+  }
+}
+DEF MUR_121 Solid {
+  translation 0.36 1.2 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.258 0.1
+      }
+    }
+  ]
+  name "mur_121"
+  boundingObject Box {
+    size 0.018 0.258 0.1
+  }
+}
+DEF MUR_122 Solid {
+  translation 0.36 1.8 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.498 0.1
+      }
+    }
+  ]
+  name "mur_122"
+  boundingObject Box {
+    size 0.018 0.498 0.1
+  }
+}
+DEF MUR_123 Solid {
+  translation 0.6 -1.56 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.498 0.1
+      }
+    }
+  ]
+  name "mur_123"
+  boundingObject Box {
+    size 0.018 0.498 0.1
+  }
+}
+DEF MUR_124 Solid {
+  translation 0.6 -0.24 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.258 0.1
+      }
+    }
+  ]
+  name "mur_124"
+  boundingObject Box {
+    size 0.018 0.258 0.1
+  }
+}
+DEF MUR_125 Solid {
+  translation 0.6 0.6 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.498 0.1
+      }
+    }
+  ]
+  name "mur_125"
+  boundingObject Box {
+    size 0.018 0.498 0.1
+  }
+}
+DEF MUR_126 Solid {
+  translation 0.6 1.56 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.498 0.1
+      }
+    }
+  ]
+  name "mur_126"
+  boundingObject Box {
+    size 0.018 0.498 0.1
+  }
+}
+DEF MUR_127 Solid {
+  translation 0.84 -1.68 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.258 0.1
+      }
+    }
+  ]
+  name "mur_127"
+  boundingObject Box {
+    size 0.018 0.258 0.1
+  }
+}
+DEF MUR_128 Solid {
+  translation 0.84 -0.72 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.258 0.1
+      }
+    }
+  ]
+  name "mur_128"
+  boundingObject Box {
+    size 0.018 0.258 0.1
+  }
+}
+DEF MUR_129 Solid {
+  translation 0.84 -0.12 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.498 0.1
+      }
+    }
+  ]
+  name "mur_129"
+  boundingObject Box {
+    size 0.018 0.498 0.1
+  }
+}
+DEF MUR_130 Solid {
+  translation 0.84 0.48 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.258 0.1
+      }
+    }
+  ]
+  name "mur_130"
+  boundingObject Box {
+    size 0.018 0.258 0.1
+  }
+}
+DEF MUR_131 Solid {
+  translation 0.84 1.68 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.738 0.1
+      }
+    }
+  ]
+  name "mur_131"
+  boundingObject Box {
+    size 0.018 0.738 0.1
+  }
+}
+DEF MUR_132 Solid {
+  translation 1.08 -0.48 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.258 0.1
+      }
+    }
+  ]
+  name "mur_132"
+  boundingObject Box {
+    size 0.018 0.258 0.1
+  }
+}
+DEF MUR_133 Solid {
+  translation 1.08 0 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.258 0.1
+      }
+    }
+  ]
+  name "mur_133"
+  boundingObject Box {
+    size 0.018 0.258 0.1
+  }
+}
+DEF MUR_134 Solid {
+  translation 1.08 0.96 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.738 0.1
+      }
+    }
+  ]
+  name "mur_134"
+  boundingObject Box {
+    size 0.018 0.738 0.1
+  }
+}
+DEF MUR_135 Solid {
+  translation 1.08 1.8 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.498 0.1
+      }
+    }
+  ]
+  name "mur_135"
+  boundingObject Box {
+    size 0.018 0.498 0.1
+  }
+}
+DEF MUR_136 Solid {
+  translation 1.32 -1.68 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.258 0.1
+      }
+    }
+  ]
+  name "mur_136"
+  boundingObject Box {
+    size 0.018 0.258 0.1
+  }
+}
+DEF MUR_137 Solid {
+  translation 1.32 -0.96 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.738 0.1
+      }
+    }
+  ]
+  name "mur_137"
+  boundingObject Box {
+    size 0.018 0.738 0.1
+  }
+}
+DEF MUR_138 Solid {
+  translation 1.32 0.24 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.258 0.1
+      }
+    }
+  ]
+  name "mur_138"
+  boundingObject Box {
+    size 0.018 0.258 0.1
+  }
+}
+DEF MUR_139 Solid {
+  translation 1.32 1.56 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.498 0.1
+      }
+    }
+  ]
+  name "mur_139"
+  boundingObject Box {
+    size 0.018 0.498 0.1
+  }
+}
+DEF MUR_140 Solid {
+  translation 1.56 -1.8 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.498 0.1
+      }
+    }
+  ]
+  name "mur_140"
+  boundingObject Box {
+    size 0.018 0.498 0.1
+  }
+}
+DEF MUR_141 Solid {
+  translation 1.56 -1.2 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.258 0.1
+      }
+    }
+  ]
+  name "mur_141"
+  boundingObject Box {
+    size 0.018 0.258 0.1
+  }
+}
+DEF MUR_142 Solid {
+  translation 1.56 -0.12 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.978 0.1
+      }
+    }
+  ]
+  name "mur_142"
+  boundingObject Box {
+    size 0.018 0.978 0.1
+  }
+}
+DEF MUR_143 Solid {
+  translation 1.56 0.72 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.258 0.1
+      }
+    }
+  ]
+  name "mur_143"
+  boundingObject Box {
+    size 0.018 0.258 0.1
+  }
+}
+DEF MUR_144 Solid {
+  translation 1.56 1.44 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.738 0.1
+      }
+    }
+  ]
+  name "mur_144"
+  boundingObject Box {
+    size 0.018 0.738 0.1
+  }
+}
+DEF MUR_145 Solid {
+  translation 1.8 -0.84 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.498 0.1
+      }
+    }
+  ]
+  name "mur_145"
+  boundingObject Box {
+    size 0.018 0.498 0.1
+  }
+}
+DEF MUR_146 Solid {
+  translation 1.8 0.24 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.258 0.1
+      }
+    }
+  ]
+  name "mur_146"
+  boundingObject Box {
+    size 0.018 0.258 0.1
+  }
+}
+DEF MUR_147 Solid {
+  translation 1.8 1.08 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 0.498 0.1
+      }
+    }
+  ]
+  name "mur_147"
+  boundingObject Box {
+    size 0.018 0.498 0.1
+  }
+}
+DEF MUR_148 Solid {
+  translation 2.04 0 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.91 0.92 0.94
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.018 4.098 0.1
+      }
+    }
+  ]
+  name "mur_148"
+  boundingObject Box {
+    size 0.018 4.098 0.1
+  }
+}
+DEF ROBOT1 E-puck {
+  translation -1.92 0 0
+  rotation 0.9888801805697481 0.14871445253142257 9.199024724516747e-06 2.830552683003244e-09
+  name "robot1"
+  controller "controllers1"
+  supervisor TRUE
+  version "2"
+  camera_width 160
+  camera_height 120
+}
+DEF ROBOT2 E-puck {
+  translation 1.92 0 0
+  rotation 0 0 0.9999999999999999 -3.14
+  name "robot2"
+  controller "controllers2"
+  supervisor TRUE
+  version "2"
+  camera_width 160
+  camera_height 120
+}
